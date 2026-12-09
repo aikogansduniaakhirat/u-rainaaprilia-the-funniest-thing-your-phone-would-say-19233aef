@@ -1,0 +1,11 @@
+{
+  "name": "u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes one line in a phone's own voice: what your phone would say if it could talk.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
